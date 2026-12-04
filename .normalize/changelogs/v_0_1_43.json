@@ -1,0 +1,14 @@
+{
+	"version": "v 0.1.43",
+	"date": "2026-12-04 18:15:09 +0100",
+	"commit_hash": "6bfbe9926beb6a4fa30a2b7da827967e6da08792",
+	"commit_message": "aggiornamento 2026 12 04 18:15 [v 0.1.43] - aggiunti file di changelog",
+	"changes": [
+		{
+			"file": "stat-block/selene.md",
+			"display_name": "Selene",
+			"status": "Modified",
+			"diff": "commit 5d0fe649a4309473880944a321028f06cff98e23\nAuthor: RickyMandichOracleServer <ricky.mandich@gmail.com>\nDate:   Fri Dec 4 18:15:09 2026 +0100\n\n    aggiornamento 2026 12 04 18:15 [v 0.1.43] - added dm filtere to selene stat block\n\ndiff --git a/stat-block/selene.md b/stat-block/selene.md\nindex eb9a06c..ca93e1b 100644\n--- a/stat-block/selene.md\n+++ b/stat-block/selene.md\n@@ -1,3 +1,4 @@\n+#dm\n ___\n > ## Selene\n > *Umanoide Media, allineamento non specificato*\n"
+		}
+	]
+}
